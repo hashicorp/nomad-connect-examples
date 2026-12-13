@@ -2,7 +2,7 @@ module github.com/hashicorp/nomad/demo/grpc-checks
 
 go 1.26.0
 
-require google.golang.org/grpc v1.85.0
+require google.golang.org/grpc v1.85.1
 
 require (
 	golang.org/x/net v0.60.0 // indirect
